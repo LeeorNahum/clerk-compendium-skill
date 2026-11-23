@@ -44,6 +44,7 @@ A framework root is the first path segment after `https://clerk.com/docs/`, such
 - Build and authenticate an MCP server with Clerk: `<framework>/guides/ai/mcp/build-mcp-server.md`. Roots: `expressjs`, `nextjs`
 - [Use Clerk's MCP server](https://clerk.com/docs/guides/ai/mcp/clerk-mcp-server.md)
 - Connect MCP-compatible clients to your MCP server: `<framework>/guides/ai/mcp/connect-mcp-client.md`. Roots: `expressjs`, `nextjs`
+- Publish a Server Card and an AI Catalog for your MCP server: `<framework>/guides/ai/mcp/discovery.md`. Roots: `expressjs`, `nextjs`
 
 ### `guides/customizing-clerk`
 

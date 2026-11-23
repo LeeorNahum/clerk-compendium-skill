@@ -67,11 +67,19 @@ A framework root is the first path segment after `https://clerk.com/docs/`, such
 
 ### `guides/development/migrating`
 
-- [Migrating](https://clerk.com/docs/guides/development/migrating/overview.md)
+- [Migrate to Clerk](https://clerk.com/docs/guides/development/migrating/overview.md)
 - [Migrating from the Astro community SDK](https://clerk.com/docs/guides/development/migrating/astro-community-sdk.md)
+- [Migrate from Auth0](https://clerk.com/docs/guides/development/migrating/auth0.md)
 - [Migrate from Auth.js to Clerk](https://clerk.com/docs/guides/development/migrating/authjs.md)
+- [Migrate from Better Auth](https://clerk.com/docs/guides/development/migrating/better-auth.md)
+- [Migrate between Clerk instances](https://clerk.com/docs/guides/development/migrating/clerk-to-clerk.md)
 - [Migrate from Cognito](https://clerk.com/docs/guides/development/migrating/cognito.md)
+- [Migrate from another platform](https://clerk.com/docs/guides/development/migrating/custom-source.md)
+- [Export your users from Clerk](https://clerk.com/docs/guides/development/migrating/export-from-clerk.md)
+- [How the CLI migrates users](https://clerk.com/docs/guides/development/migrating/how-the-cli-migrates-users.md)
+- [Plan your migration](https://clerk.com/docs/guides/development/migrating/plan-your-migration.md)
 - [Migrating from the Vue community SDK](https://clerk.com/docs/guides/development/migrating/vue-community-sdk.md)
+- [Migrate from WorkOS](https://clerk.com/docs/guides/development/migrating/workos.md)
 
 ### `guides/development/testing`
 
@@ -112,6 +120,7 @@ A framework root is the first path segment after `https://clerk.com/docs/`, such
 - [Upgrading to Clerk Core 3](https://clerk.com/docs/guides/development/upgrading/upgrade-guides/core-3.md)
 - [Upgrade to @clerk/clerk-expo v2](https://clerk.com/docs/guides/development/upgrading/upgrade-guides/expo-v2.md)
 - [Migrate from Clerk iOS SDK v0 to v1](https://clerk.com/docs/guides/development/upgrading/upgrade-guides/ios-v1.md)
+- [Upgrade to `@clerk/mcp-tools` 1.0](https://clerk.com/docs/guides/development/upgrading/upgrade-guides/mcp-tools-v1.md)
 - [Migrate away from Middleware-based auth checks](https://clerk.com/docs/guides/development/upgrading/upgrade-guides/migrate-from-create-route-matcher.md)
 - [Upgrade to @clerk/nextjs v6](https://clerk.com/docs/guides/development/upgrading/upgrade-guides/nextjs-v6.md)
 - [Upgrade from Clerk's Node SDK to the Express SDK](https://clerk.com/docs/guides/development/upgrading/upgrade-guides/node-to-express.md)

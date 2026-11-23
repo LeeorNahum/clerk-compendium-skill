@@ -32,6 +32,7 @@ A framework root is the first path segment after `https://clerk.com/docs/`, such
 ### `guides/development`
 
 - [Migrate from Firebase](https://clerk.com/docs/guides/development/migrating/firebase.md)
+- [Migrate from Supabase](https://clerk.com/docs/guides/development/migrating/supabase.md)
 
 ### `guides/development/integrations`
 

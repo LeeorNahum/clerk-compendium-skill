@@ -24,6 +24,7 @@ A framework root is the first path segment after `https://clerk.com/docs/`, such
 
 - [API keys & M2M](https://clerk.com/docs/guides/ai/eve/api-keys-and-m2m.md)
 - Sign agents in to your app with a one-time link: `<framework>/guides/ai/mcp/browser-sessions.md`. Roots: `expressjs`, `nextjs`
+- Allow public access to your MCP server before sign-in: `<framework>/guides/ai/mcp/public-access.md`. Roots: `expressjs`, `nextjs`
 
 ### `guides/configure`
 
