@@ -109,7 +109,10 @@ A framework root is the first path segment after `https://clerk.com/docs/`, such
 ### `expo`
 
 - [Clerk Expo SDK](https://clerk.com/docs/expo/reference/overview.md)
+- [`isSessionTransferError()`](https://clerk.com/docs/expo/reference/is-session-transfer-error.md)
+- [`openInBrowser()`](https://clerk.com/docs/expo/reference/open-in-browser.md)
 - [Configure passkeys for Expo](https://clerk.com/docs/expo/reference/passkeys.md)
+- [`prepareSessionTransfer()`](https://clerk.com/docs/expo/reference/prepare-session-transfer.md)
 
 ### `expressjs`
 

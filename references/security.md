@@ -38,6 +38,7 @@ A framework root is the first path segment after `https://clerk.com/docs/`, such
 - [Get started with Protect](https://clerk.com/docs/guides/protect/getting-started.md)
 - [Prevent user enumeration](https://clerk.com/docs/guides/protect/user-enumeration-protection.md)
 - [Lock accounts after failed sign-ins](https://clerk.com/docs/guides/protect/user-lockout.md)
+- [Sign-in security](https://clerk.com/docs/guides/protect/sign-in-security/overview.md)
 
 ### `guides/protect/protections`
 

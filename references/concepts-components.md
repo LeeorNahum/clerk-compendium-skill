@@ -84,6 +84,7 @@ A framework root is the first path segment after `https://clerk.com/docs/`, such
 - [Use image optimization to improve app performance](https://clerk.com/docs/guides/development/image-optimization.md)
 - [Making authenticated requests](https://clerk.com/docs/guides/development/making-requests.md)
 - Require a minimum app version: `<framework>/guides/development/minimum-app-version.md`. Roots: `android`, `expo`, `ios`
+- Open your web app signed in from a native app: `<framework>/guides/development/native-to-web.md`. Roots: `android`, `expo`, `ios`
 - [Enable offline support in your Expo app](https://clerk.com/docs/guides/development/offline-support.md)
 - [Override Clerk interfaces with custom types](https://clerk.com/docs/guides/development/override-clerk-types-interfaces.md)
 - [Next.js rendering modes and Clerk](https://clerk.com/docs/guides/development/rendering-modes.md)
